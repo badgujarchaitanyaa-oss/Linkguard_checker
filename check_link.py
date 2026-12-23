@@ -10,6 +10,7 @@ SUSPICIOUS_KEYWORDS = (
     "free",
     "bonus",
     "kyc",
+    "netbanking",
     "refund",
 )
 
